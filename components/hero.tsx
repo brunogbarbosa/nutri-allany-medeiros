@@ -6,7 +6,7 @@ import styles from "./hero.module.css";
 // Fotografia real do feed, limpa de textos sobrepostos, em todas as telas.
 const heroPortrait = {
   src: "/images/allany-hero.jpg",
-  alt: "Allany Medeiros em pé no consultório, de blusa escura e calça bege",
+  alt: "Retrato de Allany Medeiros sorrindo, de blusa rosa, olhando para a câmera",
 };
 
 export function Hero() {
