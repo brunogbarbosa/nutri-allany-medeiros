@@ -65,7 +65,8 @@ export default function Home() {
 
         <section className="editorial-pause" aria-labelledby="pause-heading">
           <div className="pause-photo">
-            <Image src="/images/allany-editorial.jpg" alt="Allany Medeiros de blazer no consultório, com vista da cidade pela janela" fill sizes="(max-width: 700px) 100vw, 52vw" />
+            <Image className="pause-photo-desktop" src="/images/allany-editorial-desktop.jpg" alt="Retrato de Allany Medeiros sorrindo, de blazer preto, no consultório" fill sizes="52vw" />
+            <Image className="pause-photo-mobile" src="/images/allany-editorial.jpg" alt="Allany Medeiros de blazer no consultório, com vista da cidade pela janela" fill sizes="100vw" />
           </div>
           <div className="pause-shade" aria-hidden="true" />
           <div className="pause-copy" data-reveal>
