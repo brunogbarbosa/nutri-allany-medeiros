@@ -25,9 +25,9 @@ function PortraitComposition() {
         <Image
           className={styles.portrait}
           src="/images/allany-sobre.jpg"
-          alt="Allany Medeiros sentada à mesa do consultório, de blusa rosa, sorrindo"
-          width={1408}
-          height={1744}
+          alt="Allany Medeiros no consultório, de blusa preta, sorrindo"
+          width={848}
+          height={1488}
           sizes="(max-width: 700px) 66vw, (max-width: 1100px) 53vw, 34vw"
         />
       </div>
